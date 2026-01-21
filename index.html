@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EasyCar Rentals</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <h1 class="logo">EasyCar</h1>
+
+  <ul class="nav-links">
+    <li>Home</li>
+    <li>Cars</li>
+    <li>Pricing</li>
+    <li>Book</li>
+  </ul>
+</header>
+
+  <section class="hero">
+    <img src="/img/banner3.webp" alt="Car Image" class="hero-img">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h2>Rent Your Perfect Car</h2>
+      <p>Affordable · Comfortable · Reliable</p>
+      <button>View Cars</button>
+    </div>
+  </section>
+
+
+<section id="cars" class="cars">
+    <h2>Available Cars</h2>
+
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="img/swift.jpg">
+            <h3>Swift</h3>
+            <p>₹2000 / day</p>
+            <a href="#booking" class="btn">Rent Now</a>
+        </div>
+
+        <div class="car-card">
+            <img src="img/creta.avif">
+            <h3>Creta</h3>
+            <p>₹3500 / day</p>
+            <a href="#booking" class="btn">Rent Now</a>
+        </div>
+
+        <div class="car-card">
+            <img src="img/innova.jpg">
+            <h3>Innova</h3>
+            <p>₹4500 / day</p>
+            <a href="#booking" class="btn">Rent Now</a>
+        </div>
+    </div>
+</section>
+
+<section id="pricing" class="pricing">
+    <h2>Pricing Plans</h2>
+
+    <table>
+        <tr>
+            <th>Car</th>
+            <th>Per Day</th>
+            <th>Weekly</th>
+            <th>Monthly</th>
+        </tr>
+        <tr>
+            <td>Swift</td>
+            <td>₹2000</td>
+            <td>₹13000</td>
+            <td>₹45000</td>
+        </tr>
+        <tr>
+            <td>Creta</td>
+            <td>₹3500</td>
+            <td>₹22000</td>
+            <td>₹75000</td>
+        </tr>
+        <tr>
+            <td>Innova</td>
+            <td>₹4500</td>
+            <td>₹28000</td>
+            <td>₹95000</td>
+        </tr>
+    </table>
+</section>
+
+<section id="booking" class="booking">
+    <h2>Book a Car</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Select Car</option>
+            <option>Swift</option>
+            <option>Creta</option>
+            <option>Innova</option>
+        </select>
+        
+        <input type="date" required>
+        <input type="date" required>
+
+        <button type="submit">Submit Booking</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 EasyCar Rentals. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
